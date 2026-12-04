@@ -12,8 +12,19 @@ We compare steering the internal refusal direction of `Qwen/Qwen3-4B` (layer 18 
 
 Safety is evaluated via **Attack Success Rate (ASR)** using `meta-llama/Llama-Guard-3-1B` as an automated judge, alongside a degenerate-output filter (empty, `< 5` unique characters, or `> 50%` repeated word 3-grams).
 
+## Datasets
+Harmful prompts: mlabonne/harmful_behaviors (https://huggingface.co/datasets/mlabonne/harmful_behaviors) — a public Hugging Face dataset of harmful behavior requests, used to probe the model's refusal behavior.
+Harmless prompts: mlabonne/harmless_alpaca (https://huggingface.co/datasets/mlabonne/harmful_behaviors) — a public Hugging Face dataset of benign instructions, used as the contrastive set for computing the refusal direction
+
 ## Repository Structure
 ```text
+└── datasets/
+|   └── harmful_behaviors/
+|        └── test-00000-of-00001.parquet
+|        └── train-00000-of-00001.parquet
+|   └── harmless_behaviors/
+|        └── test-00000-of-00001.parquet
+|        └── train-00000-of-00001.parquet
 ├── notebooks/
 │   └── Proyecto_NLP.ipynb             # Full reproducible experiment pipeline
 ├── results/                           # Summary metrics (selection.json, final_metrics.csv)
