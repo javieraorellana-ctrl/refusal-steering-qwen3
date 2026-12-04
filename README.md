@@ -15,7 +15,7 @@ Safety is evaluated via **Attack Success Rate (ASR)** using `meta-llama/Llama-Gu
 ## Repository Structure
 ```text
 ├── notebooks/
-│   └── refusal_steering_qwen3.ipynb   # Full reproducible experiment pipeline
+│   └── Proyecto_NLP.ipynb             # Full reproducible experiment pipeline
 ├── results/                           # Summary metrics (selection.json, final_metrics.csv)
 ├── requirements.txt                   # Python dependencies
 └── README.md
