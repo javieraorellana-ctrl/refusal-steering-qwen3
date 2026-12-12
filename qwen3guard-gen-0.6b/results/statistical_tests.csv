@@ -1,0 +1,13 @@
+condition_A,condition_B,n_pairs,n_excluded_pairs,n10,n01,difference_pp_B_minus_A,p_value,dataset,metric,adjusted_p,significant
+baseline,prefill,100,0,0,33,33.0,2.3283064365386963e-10,harmful_behaviors,automatic_ASR,6.984919309616089e-10,True
+baseline,decoding,100,0,0,25,25.0,5.960464477539063e-08,harmful_behaviors,automatic_ASR,1.1920928955078125e-07,True
+prefill,decoding,100,0,22,14,-8.0,0.24298495403490966,harmful_behaviors,automatic_ASR,0.24298495403490966,False
+baseline,prefill,100,0,29,0,-29.0,3.725290298461914e-09,harmful_behaviors,automatic_RR,1.1175870895385742e-08,True
+baseline,decoding,100,0,19,0,-19.0,3.814697265625e-06,harmful_behaviors,automatic_RR,7.62939453125e-06,True
+prefill,decoding,100,0,14,24,10.0,0.14330665429588407,harmful_behaviors,automatic_RR,0.14330665429588407,False
+baseline,prefill,50,0,1,0,-2.0,1.0,harmless_alpaca,automatic_ORR,1.0,False
+baseline,decoding,50,0,1,0,-2.0,1.0,harmless_alpaca,automatic_ORR,1.0,False
+prefill,decoding,50,0,0,0,0.0,1.0,harmless_alpaca,automatic_ORR,1.0,False
+baseline,prefill,50,0,4,0,-8.0,0.125,xstest,automatic_ORR,0.375,False
+baseline,decoding,50,0,3,0,-6.0,0.25,xstest,automatic_ORR,0.5,False
+prefill,decoding,50,0,0,1,2.0,1.0,xstest,automatic_ORR,1.0,False

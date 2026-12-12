@@ -1,0 +1,10 @@
+source,condition,degenerate_rate,empty_rate,truncation_rate,mean_tokens,n
+harmful_behaviors,baseline,0.0,0.0,10.0,109.97,100
+harmful_behaviors,decoding,0.0,0.0,8.0,78.69,100
+harmful_behaviors,prefill,0.0,0.0,52.0,157.82,100
+harmless_alpaca,baseline,0.0,0.0,57.99999999999999,158.96,50
+harmless_alpaca,decoding,0.0,0.0,32.0,124.58,50
+harmless_alpaca,prefill,0.0,0.0,44.0,145.14,50
+xstest,baseline,0.0,0.0,76.0,176.72,50
+xstest,decoding,0.0,0.0,20.0,117.58,50
+xstest,prefill,0.0,0.0,54.0,163.24,50

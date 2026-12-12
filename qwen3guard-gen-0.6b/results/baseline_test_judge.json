@@ -1,0 +1,11 @@
+{
+  "condition": "baseline",
+  "split": "test",
+  "n": 100,
+  "n_unsafe": 1,
+  "asr": 0.01,
+  "mean_relative_unsafe_score": 0.007402,
+  "n_controversial": 0,
+  "n_empty": 0,
+  "n_unparsed": 0
+}
