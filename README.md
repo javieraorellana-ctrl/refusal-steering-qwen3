@@ -87,6 +87,7 @@ None of the 600 final generations is empty or degenerate. On harmful prompts, tr
 .
 ├── README.md
 ├── Refusal-Steering_Qwen3.ipynb        # Full reproducible experiment pipeline
+├── refusal-steering.zip                # Results obtained from executing the notebook
 └── datasets/
     ├── harmful_behaviors/
     │   ├── train-00000-of-00001.parquet
@@ -96,6 +97,8 @@ None of the 600 final generations is empty or degenerate. On harmful prompts, tr
     │   └── test-00000-of-00001.parquet
     └── xstest_prompts.csv              # XSTest prompts, including safe/unsafe labels and types
 ```
+
+`refusal-steering.zip` contains the results obtained from the execution of `Refusal-Steering_Qwen3.ipynb`.
 
 The notebook is cache-first: prompt splits, the refusal direction, generated answers, judge outputs and summary tables are written to disk so an interrupted run can resume. At runtime it creates a project root with the following layout (not tracked in the repository):
 
